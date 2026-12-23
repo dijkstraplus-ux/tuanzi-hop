@@ -1,0 +1,53 @@
+{
+  "name": "tuanzi-hop",
+  "version": "1.0.0",
+  "description": "A one-button game for the wait: hold to wind Tuanzi up, let go to hop to the next thing on the desk.",
+  "author": {
+    "name": "fulin",
+    "url": "https://github.com/dijkstraplus-ux"
+  },
+  "license": "MIT",
+  "extensions": {
+    "pro.mira": {
+      "apiVersion": 1,
+      "engines": ">=0.0.902",
+      "category": "appearance",
+      "displayName": "Tuanzi Hop",
+      "displayNameZh": "团子跳跳",
+      "descriptionZh": "一个键的休闲小游戏：按住蓄力，松手起跳，让团子从一件桌面小东西跳到下一件，踩中正中间连着加分。",
+      "icon": "pro.mira/icon.png",
+      "cover": "pro.mira/cover.png",
+      "screenshots": [
+        {
+          "src": "pro.mira/assets/shot-1.png",
+          "caption": "Land dead centre again and again and each hop is worth more",
+          "captionZh": "连续踩中正中间，一跳比一跳分多"
+        },
+        {
+          "src": "pro.mira/assets/shot-2.png",
+          "caption": "Fall flat, hop again, and join the board of your space if you like",
+          "captionZh": "摔扁了就再来一局，愿意的话可以上本空间排行"
+        },
+        {
+          "src": "pro.mira/assets/shot-3.png",
+          "caption": "Follows light and dark; coffee and a record give points for a short rest",
+          "captionZh": "跟随浅色和深色；停在咖啡和唱片上歇一会儿有加分"
+        }
+      ],
+      "contributes": {
+        "apps": [
+          {
+            "id": "play",
+            "title": "Tuanzi Hop",
+            "titleZh": "团子跳跳",
+            "ui": "pro.mira/ui/hop.html",
+            "surfaces": ["desktop", "web"],
+            "minWidth": 320,
+            "status": true,
+            "icon": "pro.mira/icon.png"
+          }
+        ]
+      }
+    }
+  }
+}
