@@ -29,7 +29,7 @@ Everyone in the same Mira space can share a board. Nobody is on it until they ch
 - No permissions, no network, no files. Sound is off until you turn it on.
 - It follows light and dark, and turns off spins and particles when the system asks for reduced motion.
 - It stops drawing when nothing moves or the page is out of sight.
-- English, Chinese and Japanese. Desktop and web; Mira 0.0.902 or later.
+- English, Chinese and Japanese. Desktop and web with Mira 0.0.902 or later; Android and a phone's browser once Mira opens plugin pages there (More > Apps).
 
 ## Files
 

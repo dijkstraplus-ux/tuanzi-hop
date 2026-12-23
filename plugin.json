@@ -1,6 +1,6 @@
 {
   "name": "tuanzi-hop",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A one-button game for the wait: hold to wind Tuanzi up, let go to hop to the next thing on the desk.",
   "author": {
     "name": "fulin",
@@ -41,7 +41,7 @@
             "title": "Tuanzi Hop",
             "titleZh": "团子跳跳",
             "ui": "pro.mira/ui/hop.html",
-            "surfaces": ["desktop", "web"],
+            "surfaces": ["desktop", "web", "phone"],
             "minWidth": 320,
             "status": true,
             "icon": "pro.mira/icon.png"
